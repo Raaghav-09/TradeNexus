@@ -1,0 +1,29 @@
+# Build artifacts
+engine/build/
+api/dist/
+api/node_modules/
+web/dist/
+web/node_modules/
+tools/node_modules/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.make
+
+# Node
+*.log
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
